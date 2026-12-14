@@ -53,6 +53,31 @@ The project explores how quantitative research concepts can be translated into s
 - Order lifecycle and state-reconciliation architecture.
 - Execution safeguards and failure-handling requirements.
 - Research workflow and system-state design.
+- ## Published Research
+
+I have published two independent research books examining systematic trading, quantitative evidence, financial-market information and the reliability of commonly used analytical methods.
+
+### 1. Why Your Indicators Aren't Giving You an Edge
+*A Plain-Language Guide to Testing Ideas, Reading Backtests, and Building a Repeatable Trading Process*
+
+A practical, research-based guide to formulating testable hypotheses, evaluating indicators, interpreting statistical results, assessing backtest reliability and distinguishing apparent patterns from evidence of a genuine edge.
+
+- **Published:** 13 December 2026
+- **Platform:** Zenodo
+- **DOI:** `10.5281/zenodo.25148222`
+- **Record:** https://doi.org/10.5281/zenodo.25148222
+
+### 2. The Information Myth
+*What 20 Years of NIFTY Data Says About AI, PCR, Smart Money and Classical Indicators*
+
+An empirical examination of commonly used financial-market information sources and trading signals, including AI-based market-direction prediction, Put-Call Ratio (PCR), Smart Money Concepts, open interest, Max Pain and classical technical indicators.
+
+- **Published:** 13 December 2026
+- **Platform:** Zenodo
+- **DOI:** `10.5281/zenodo.25146696`
+- **Record:** https://doi.org/10.5281/zenodo.25146696
+
+Both publications are independent research works intended for educational and research discussion. Their findings should be interpreted within the datasets, assumptions, testing procedures and limitations described in the respective publications.
 
 **3. AI-Assisted Development and Validation**
 - Translating research requirements into implementation specifications.
