@@ -1,120 +1,181 @@
-# Md-Abdul-Alim
-### Independent Quantitative Researcher | Research Systems Developer | AI Evaluation Contributor
+# Md Abdul Alim
 
-I work at the intersection of quantitative research, statistical validation, Python-based research engineering and AI model evaluation.
+### Independent Quantitative Researcher | Systematic Trading Research | AI-Assisted Research Systems Developer
 
-My focus is building structured, testable and reproducible research systems. I am particularly interested in understanding how analytical models behave, identifying failure patterns, evaluating hypotheses and translating research concepts into verifiable software.
+I work on quantitative and systematic trading research, combining financial market analysis, statistical validation, experimental design and AI-assisted research systems development.
+
+My focus is understanding market behaviour, formulating and testing systematic hypotheses, evaluating strategy robustness, and developing structured research systems.
+
+I use AI-assisted development to translate research concepts, analytical requirements and system designs into working software. My contribution centres on research direction, problem formulation, system logic, experimental design, testing, output evaluation and validation.
+
+I believe that a research system should be judged by the quality of its evidence, the reliability of its methodology and its ability to withstand independent scrutiny.
 
 ---
 
-## Areas of Interest
+## Core Research Interests
 
-- Quantitative and systematic research
-- Time-series analysis and statistical modelling
-- Experimental design and hypothesis testing
-- Python-based research infrastructure
-- Algorithmic system architecture and validation
-- AI model evaluation and response-quality assessment
-- Reasoning, numerical accuracy and instruction-following evaluation
-- Robustness testing and reproducibility
+- Quantitative and systematic trading research
+- Financial time-series analysis
+- Market behaviour and volatility research
+- Statistical hypothesis testing
+- Strategy design and backtesting methodology
+- Signal evaluation and robustness analysis
+- Portfolio-level risk architecture
+- Execution-system design and validation
+- In-sample and out-of-sample testing
+- Reproducible quantitative research
 
 ---
 
 ## Featured Research Project
 
-### AQUANT — Quantitative Research & Engineering Framework
+### AQUANT — Quantitative Research & Systems Framework
 
-AQUANT is an independent research and software-engineering initiative focused on systematic quantitative research, experimental validation and robust execution architecture.
+AQUANT is an independent quantitative research and engineering initiative focused on systematic market research, strategy evaluation, experimental validation and robust trading-system architecture.
 
-**Research and engineering contributions:**
+The project explores how quantitative research concepts can be translated into structured, testable and auditable systems.
 
-- Development of modular quantitative research architectures.
-- Design of multi-instrument system components.
-- Portfolio-level risk-control architecture.
-- Order lifecycle and state-reconciliation research.
-- Historical data analysis and backtesting methodology.
-- Statistical evaluation of experimental hypotheses.
-- Automated testing, audit trails and version-controlled development.
-- Separation of research evidence, engineering verification and deployment authorization.
+### Research Contributions
 
-**Engineering principles:**
+**1. Quantitative Research**
+- Systematic strategy formulation and evaluation.
+- Multi-instrument quantitative research.
+- Financial time-series and market behaviour analysis.
+- Signal and feature evaluation.
+- Historical backtesting and experimental comparison.
+- Statistical validation of research hypotheses.
+- Strategy robustness and sensitivity analysis.
 
-- Reproducibility over anecdotal results.
-- Evidence-based acceptance criteria.
-- Fail-closed safety architecture.
-- Explicit separation of in-sample and out-of-sample evidence.
-- Version-controlled research and implementation.
+**2. Research Systems Architecture**
+- Design of modular multi-instrument architectures.
+- Portfolio-level risk-control design.
+- Position and exposure management logic.
+- Order lifecycle and state-reconciliation architecture.
+- Execution safeguards and failure-handling requirements.
+- Research workflow and system-state design.
+
+**3. AI-Assisted Development and Validation**
+- Translating research requirements into implementation specifications.
+- AI-assisted development of analytical and quantitative systems.
+- Iterative testing, debugging and refinement.
+- Reviewing implementation behaviour against intended logic.
+- Designing test cases and acceptance criteria.
+- Evaluating system outputs and identifying implementation failures.
+
+**4. Research Governance**
+- Version-controlled research development.
+- Explicit experimental acceptance criteria.
+- Data integrity and reproducibility controls.
+- Separation of historical evidence and forward validation.
+- Distinction between engineering verification and strategy validation.
 - Transparent documentation of unsuccessful experiments.
 
-AQUANT is an evolving research project. Engineering verification and historical results are not presented as proof of future performance.
+### Engineering Principles
+
+- Evidence before performance claims.
+- Reproducibility over anecdotal results.
+- Statistical validation before accepting a hypothesis.
+- Fail-closed safety architecture.
+- Explicit separation of in-sample and out-of-sample evidence.
+- Transparent documentation of limitations and failures.
+
+AQUANT is an evolving research initiative. Historical backtest results and engineering verification are treated as distinct forms of evidence and are not presented as guarantees of future performance.
 
 ---
 
-## Research Contributions
+## Additional Research Area: AI Model Evaluation
 
-### 1. Quantitative Research
-- Time-series data analysis.
-- Feature and signal evaluation.
-- Statistical hypothesis testing.
-- Experimental comparison and ablation studies.
-- Model robustness and sensitivity analysis.
+I am also developing an independent research framework for evaluating AI-generated analytical responses.
 
-### 2. Research Engineering
-- Python-based analytical tools.
-- Modular software architecture.
-- Automated validation and regression testing.
-- Data integrity and reproducibility controls.
-- Research documentation and version governance.
+The objective is to investigate model reliability, reasoning quality, numerical accuracy, instruction following and reproducibility through structured experiments.
 
-### 3. AI Evaluation
-- AI-generated analytical response evaluation.
-- Reasoning and numerical accuracy assessment.
-- Instruction-following evaluation.
-- Identification of model failure patterns.
-- Robustness and consistency testing.
+### Current Research Framework
 
-### 4. Open-Source Collaboration
-I am interested in contributing to projects involving:
+**AI-MODEL-EVALUATION**
 
-- Quantitative research tools.
-- Python research libraries.
-- Statistical validation frameworks.
-- AI evaluation and benchmarking.
-- Data analysis and reproducibility.
-- Research documentation and testing.
+Research areas include:
+
+- Factual accuracy assessment.
+- Logical reasoning evaluation.
+- Numerical and mathematical accuracy.
+- Instruction-following assessment.
+- Uncertainty and unsupported-claim identification.
+- Response consistency and robustness.
+- Experimental design and reproducibility.
+
+The initial benchmark is being developed around 100 test questions distributed across five evaluation categories.
+
+The framework is intended to support transparent, evidence-based comparison of AI model behaviour. Benchmark development and validation are ongoing.
 
 ---
 
-## Technical Interests
+## Research and Development Approach
 
-**Languages:** Python, Pine Script, SQL
+My approach combines independent research direction with AI-assisted implementation.
 
-**Research:** Statistical analysis, time-series analysis, experimental design, backtesting and model validation.
+My primary contributions involve:
 
-**Engineering:** Modular architecture, automated testing, version control, data validation and software documentation.
+1. Identifying research problems and formulating hypotheses.
+2. Defining analytical requirements and system behaviour.
+3. Designing research methodologies and system architecture.
+4. Translating concepts into structured implementation specifications.
+5. Directing iterative AI-assisted development.
+6. Examining outputs, testing behaviour and identifying failures.
+7. Evaluating results against predefined acceptance criteria.
+8. Documenting findings, limitations and improvements.
 
-**Platforms:** GitHub, TradingView and Python research environments.
-
----
-
-## Contribution Philosophy
-
-I believe meaningful technical contributions should be:
-
-1. Reproducible.
-2. Independently verifiable.
-3. Clearly documented.
-4. Statistically defensible.
-5. Transparent about limitations and failures.
-
-I value rigorous experimentation over impressive-looking metrics and reliable engineering over unnecessary complexity.
+I focus on the research logic, system requirements, experimental integrity and validation of outcomes rather than claiming independent programming-language proficiency.
 
 ---
 
-## Collaboration
+## Technical and Analytical Interests
 
-I welcome opportunities to contribute to open-source research, AI evaluation, quantitative analysis, Python development and reproducible experimentation.
+**Quantitative Research:** Financial markets, time-series analysis, statistical modelling, volatility research, backtesting and risk analysis.
+
+**Research Development:** AI-assisted coding, requirement specification, system logic design, iterative debugging and implementation review.
+
+**System Validation:** Test-case design, regression testing, data integrity, reproducibility and audit documentation.
+
+**Research Platforms:** GitHub, TradingView, AI-assisted development environments and quantitative research platforms.
+
+---
+
+## Research Philosophy
+
+I believe meaningful research should follow five principles:
+
+1. Reproducible rather than anecdotal.
+2. Independently verifiable rather than assumption-driven.
+3. Statistically defensible rather than performance-oriented.
+4. Transparent about limitations and failures.
+5. Governed by explicit evidence and acceptance criteria.
+
+I value rigorous experimentation, critical evaluation and reliable system behaviour over unnecessary complexity or impressive-looking metrics.
+
+---
+
+## Collaboration and Contributions
+
+I am interested in research collaboration and contributions involving:
+
+- Quantitative and systematic trading research.
+- Financial market data analysis.
+- Strategy research and validation.
+- Risk-management system architecture.
+- AI-assisted research development.
+- AI model evaluation and benchmarking.
+- Experimental design and reproducibility.
+
+---
+
+## Contact
 
 **Email:** alimnerim@gmail.com
 
 **Location:** India
+
+**Research Portfolio:** [Md Abdul Alim — Research Portfolio](https://sites.google.com/view/mdabdulalimairesearchportfolio/home)
+
+---
+
+*Independent research, continuous experimentation and evidence-based development.*
